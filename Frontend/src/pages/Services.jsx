@@ -78,14 +78,14 @@ export default function Services() {
       <section className="relative overflow-hidden bg-slate-900 py-24 sm:py-32">
         {/* Dekorasi Background */}
         <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiMzMzQxNTUiIGZpbGwtb3BhY2l0eT0iMC4xNSI+PHBhdGggZD0iTTM2IDM0djI2aDJWMzRoMjZ2LTJoLTI2VjJoLTJ2MjZIMnYyaDM0eiIvPjwvZz48L2c+PC9zdmc+')] opacity-20" aria-hidden="true"></div>
-        <div className="absolute -top-40 -right-40 h-[500px] w-[500px] rounded-full bg-cyan-600/20 blur-[100px]" aria-hidden="true"></div>
+        <div className="absolute -top-40 -right-40 h-[500px] w-[500px] rounded-full bg-orange-600/20 blur-[100px]" aria-hidden="true"></div>
 
         <div className="relative mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
-          <span className="text-sm font-bold uppercase tracking-widest text-cyan-500">
+          <span className="text-sm font-bold uppercase tracking-widest text-orange-500">
             What We Do
           </span>
           <h1 className="mt-4 text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
-            Comprehensive <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">IT Solutions</span>
+            Comprehensive <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-blue-500">IT Solutions</span>
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-base text-slate-300 sm:text-lg">
             Kami merancang, membangun, dan memelihara infrastruktur teknologi yang memungkinkan bisnis Anda beroperasi lebih cerdas, aman, dan efisien.
@@ -103,10 +103,10 @@ export default function Services() {
             {servicesList.map((service, index) => (
               <article 
                 key={index} 
-                className="group relative flex flex-col justify-between rounded-2xl bg-white p-8 shadow-lg ring-1 ring-slate-200 transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-cyan-900/10 hover:ring-cyan-500"
+                className="group relative flex flex-col justify-between rounded-2xl bg-white p-8 shadow-lg ring-1 ring-slate-200 transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-orange-900/10 hover:ring-orange-500"
               >
                 <div>
-                  <div className="mb-6 inline-flex h-14 w-14 items-center justify-center rounded-xl bg-slate-100 text-cyan-600 transition-colors duration-300 group-hover:bg-cyan-500 group-hover:text-white">
+                  <div className="mb-6 inline-flex h-14 w-14 items-center justify-center rounded-xl bg-slate-100 text-orange-600 transition-colors duration-300 group-hover:bg-orange-500 group-hover:text-white">
                     {service.icon}
                   </div>
                   <h3 className="mb-3 text-xl font-bold text-slate-900">{service.title}</h3>
@@ -119,7 +119,7 @@ export default function Services() {
                   <ul className="space-y-3">
                     {service.features.map((feature, idx) => (
                       <li key={idx} className="flex items-start text-sm font-medium text-slate-700">
-                        <svg className="mr-3 h-5 w-5 shrink-0 text-cyan-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                        <svg className="mr-3 h-5 w-5 shrink-0 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                           <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
                         </svg>
                         {feature}
@@ -155,7 +155,7 @@ export default function Services() {
 
             {/* Step 1 */}
             <div className="relative text-center">
-              <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-cyan-600 text-xl font-bold border-4 border-slate-900 relative z-10">
+              <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-orange-600 text-xl font-bold border-4 border-slate-900 relative z-10">
                 1
               </div>
               <h3 className="mt-6 text-lg font-bold">Discovery</h3>
@@ -164,7 +164,7 @@ export default function Services() {
 
             {/* Step 2 */}
             <div className="relative text-center">
-              <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-slate-800 text-xl font-bold border-4 border-slate-900 relative z-10 transition-colors hover:bg-cyan-600">
+              <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-slate-800 text-xl font-bold border-4 border-slate-900 relative z-10 transition-colors hover:bg-orange-600">
                 2
               </div>
               <h3 className="mt-6 text-lg font-bold">Planning</h3>
@@ -173,7 +173,7 @@ export default function Services() {
 
             {/* Step 3 */}
             <div className="relative text-center">
-              <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-slate-800 text-xl font-bold border-4 border-slate-900 relative z-10 transition-colors hover:bg-cyan-600">
+              <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-slate-800 text-xl font-bold border-4 border-slate-900 relative z-10 transition-colors hover:bg-orange-600">
                 3
               </div>
               <h3 className="mt-6 text-lg font-bold">Deployment</h3>
@@ -182,7 +182,7 @@ export default function Services() {
 
             {/* Step 4 */}
             <div className="relative text-center">
-              <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-slate-800 text-xl font-bold border-4 border-slate-900 relative z-10 transition-colors hover:bg-cyan-600">
+              <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-slate-800 text-xl font-bold border-4 border-slate-900 relative z-10 transition-colors hover:bg-orange-600">
                 4
               </div>
               <h3 className="mt-6 text-lg font-bold">Maintenance</h3>
@@ -196,15 +196,15 @@ export default function Services() {
       {/* ========================================= */}
       {/* 4. CALL TO ACTION (CTA)                   */}
       {/* ========================================= */}
-      <section className="bg-cyan-600">
+      <section className="bg-orange-600">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:flex lg:items-center lg:justify-between lg:px-8 lg:py-20">
           <h2 className="text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
             <span className="block">Siap meningkatkan infrastruktur Anda?</span>
-            <span className="block text-cyan-100 mt-1">Jadwalkan konsultasi gratis hari ini.</span>
+            <span className="block text-orange-100 mt-1">Jadwalkan konsultasi gratis hari ini.</span>
           </h2>
           <div className="mt-8 flex lg:mt-0 lg:flex-shrink-0">
             <div className="inline-flex rounded-md shadow">
-              <a href="#" className="inline-flex items-center justify-center rounded-lg border border-transparent bg-white px-8 py-4 text-base font-bold text-cyan-600 hover:bg-cyan-50 transition-colors">
+              <a href="#" className="inline-flex items-center justify-center rounded-lg border border-transparent bg-white px-8 py-4 text-base font-bold text-orange-600 hover:bg-orange-50 transition-colors">
                 Hubungi Tim IT Kami
               </a>
             </div>

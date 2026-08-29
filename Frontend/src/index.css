@@ -1,5 +1,19 @@
 @import "tailwindcss";
 
+@theme {
+  --color-orange-400: #fd8a3e;
+  --color-orange-500: #fb7418;
+  --color-orange-600: #e06312;
+  --color-orange-900: #7d3305;
+
+  --color-blue-400: #1b63c2;
+  --color-blue-500: #0b4ba2;
+  --color-blue-600: #0a4ca2;
+  --color-blue-700: #083c82;
+  --color-blue-800: #062b5c;
+  --color-blue-900: #041c3d;
+}
+
 :root {
   font-family: Inter, system-ui, sans-serif;
   color: #0f172a;

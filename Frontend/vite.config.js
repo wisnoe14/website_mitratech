@@ -12,7 +12,7 @@ export default defineConfig({
   server: {
     // Tambahkan baris di bawah ini
     allowedHosts: [
-      '1f97-103-170-188-2.ngrok-free.app', // Ganti dengan token atau domain spesifik Anda, atau gunakan true jika ingin mengizinkan semua host
+      'ccbb-103-47-9-79.ngrok-free.app', // Ganti dengan token atau domain spesifik Anda, atau gunakan true jika ingin mengizinkan semua host
     ]
   }
 })

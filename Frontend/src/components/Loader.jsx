@@ -9,7 +9,7 @@ export default function GlobalLoader() {
       <div className="relative flex items-center justify-center">
         
         {/* Lingkaran Luar (Berputar ke Kanan) */}
-        <div className="absolute h-20 w-20 animate-spin rounded-full border-4 border-slate-700 border-t-cyan-500"></div>
+        <div className="absolute h-20 w-20 animate-spin rounded-full border-4 border-slate-700 border-t-orange-500"></div>
         
         {/* Lingkaran Dalam (Berputar ke Kiri / Berlawanan) */}
         <div 
@@ -18,7 +18,7 @@ export default function GlobalLoader() {
         ></div>
         
         {/* Logo atau Ikon di Tengah (Opsional) */}
-        <svg className="h-6 w-6 text-cyan-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+        <svg className="h-6 w-6 text-orange-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
           <path strokeLinecap="round" strokeLinejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
         </svg>
 
@@ -26,7 +26,7 @@ export default function GlobalLoader() {
 
       {/* Teks Loading yang Berkedip Lembut */}
       <div className="mt-8 text-center">
-        <p className="animate-pulse text-lg font-semibold tracking-widest text-cyan-400 uppercase">
+        <p className="animate-pulse text-lg font-semibold tracking-widest text-orange-400 uppercase">
           Memuat
         </p>
         <p className="mt-1 text-sm text-slate-400">

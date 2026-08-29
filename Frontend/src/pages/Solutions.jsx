@@ -82,15 +82,15 @@ export default function Solutions() {
       {/* ========================================= */}
       <section className="relative overflow-hidden bg-slate-900 py-24 sm:py-32">
         {/* Dekorasi Cahaya Latar (Glow) */}
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 h-[300px] w-[800px] rounded-[100%] bg-cyan-500/20 blur-[120px] pointer-events-none"></div>
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 h-[300px] w-[800px] rounded-[100%] bg-orange-500/20 blur-[120px] pointer-events-none"></div>
 
         <div className="relative mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
-          <span className="inline-block rounded-full bg-cyan-900/50 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-cyan-400 border border-cyan-700">
+          <span className="inline-block rounded-full bg-orange-900/50 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-orange-400 border border-orange-700">
             Tailored Industry Solutions
           </span>
           <h1 className="mt-6 text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
             Satu Infrastruktur,<br className="hidden sm:block" /> 
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">Beragam Solusi Bisnis</span>
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-blue-500">Beragam Solusi Bisnis</span>
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-base text-slate-300 sm:text-lg">
             Setiap industri memiliki tantangan teknologinya masing-masing. Kami merancang arsitektur IT yang spesifik, skalabel, dan efisien untuk menjawab kebutuhan unik sektor bisnis Anda.
@@ -108,15 +108,15 @@ export default function Solutions() {
             {solutionsList.map((solution, index) => (
               <article 
                 key={index} 
-                className="group relative flex flex-col justify-between overflow-hidden rounded-2xl bg-white shadow-sm border border-slate-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:border-cyan-200"
+                className="group relative flex flex-col justify-between overflow-hidden rounded-2xl bg-white shadow-sm border border-slate-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:border-orange-200"
               >
                 {/* Pita Label Industri */}
-                <div className="absolute top-0 left-0 bg-cyan-500 px-4 py-1.5 rounded-br-lg text-xs font-bold text-white tracking-wider">
+                <div className="absolute top-0 left-0 bg-orange-500 px-4 py-1.5 rounded-br-lg text-xs font-bold text-white tracking-wider">
                   {solution.industry}
                 </div>
 
                 <div className="p-8 pt-12">
-                  <div className="mb-6 inline-flex h-16 w-16 items-center justify-center rounded-2xl bg-slate-50 text-cyan-600 transition-transform duration-300 group-hover:scale-110 group-hover:bg-cyan-50">
+                  <div className="mb-6 inline-flex h-16 w-16 items-center justify-center rounded-2xl bg-slate-50 text-orange-600 transition-transform duration-300 group-hover:scale-110 group-hover:bg-orange-50">
                     {solution.icon}
                   </div>
                   <h3 className="mb-3 text-2xl font-bold text-slate-900 leading-tight">
@@ -152,11 +152,11 @@ export default function Solutions() {
             {/* Visualisasi Solusi Integrasi (Menggunakan CSS/SVG) */}
             <div className="relative aspect-square w-full max-w-md mx-auto lg:max-w-none">
               <div className="absolute inset-0 rounded-full border border-dashed border-slate-300 animate-[spin_60s_linear_infinite]"></div>
-              <div className="absolute inset-8 rounded-full border border-dashed border-cyan-200 animate-[spin_40s_linear_infinite_reverse]"></div>
+              <div className="absolute inset-8 rounded-full border border-dashed border-orange-200 animate-[spin_40s_linear_infinite_reverse]"></div>
               
               {/* Pusat Solusi */}
               <div className="absolute inset-0 flex items-center justify-center">
-                <div className="h-32 w-32 rounded-full bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center shadow-2xl shadow-cyan-500/40 z-20">
+                <div className="h-32 w-32 rounded-full bg-gradient-to-br from-orange-500 to-blue-600 flex items-center justify-center shadow-2xl shadow-orange-500/40 z-20">
                   <span className="text-white font-bold text-center leading-tight">
                     Central<br/>Integrated<br/>System
                   </span>
@@ -184,19 +184,19 @@ export default function Solutions() {
                 Arsitektur Terintegrasi <br/> Tanpa Celah
               </h2>
               <p className="mt-6 text-base text-slate-600 leading-relaxed">
-                Di era digital, memiliki jaringan komputer, kamera CCTV, dan sistem komunikasi yang terpisah-pisah sangatlah tidak efisien. Kami membangun fondasi <strong className="text-cyan-600 font-bold">Infrastruktur Terpusat</strong> di mana seluruh teknologi operasional Anda dapat dipantau dan dikendalikan dari satu titik pusat (Command Center).
+                Di era digital, memiliki jaringan komputer, kamera CCTV, dan sistem komunikasi yang terpisah-pisah sangatlah tidak efisien. Kami membangun fondasi <strong className="text-orange-600 font-bold">Infrastruktur Terpusat</strong> di mana seluruh teknologi operasional Anda dapat dipantau dan dikendalikan dari satu titik pusat (Command Center).
               </p>
               <ul className="mt-8 space-y-4">
                 <li className="flex items-center text-sm font-medium text-slate-800">
-                  <span className="flex h-8 w-8 items-center justify-center rounded-full bg-cyan-100 text-cyan-600 mr-4">✓</span>
+                  <span className="flex h-8 w-8 items-center justify-center rounded-full bg-orange-100 text-orange-600 mr-4">✓</span>
                   Efisensi biaya perawatan hingga 40%
                 </li>
                 <li className="flex items-center text-sm font-medium text-slate-800">
-                  <span className="flex h-8 w-8 items-center justify-center rounded-full bg-cyan-100 text-cyan-600 mr-4">✓</span>
+                  <span className="flex h-8 w-8 items-center justify-center rounded-full bg-orange-100 text-orange-600 mr-4">✓</span>
                   Respons keamanan (Security Response) yang jauh lebih cepat
                 </li>
                 <li className="flex items-center text-sm font-medium text-slate-800">
-                  <span className="flex h-8 w-8 items-center justify-center rounded-full bg-cyan-100 text-cyan-600 mr-4">✓</span>
+                  <span className="flex h-8 w-8 items-center justify-center rounded-full bg-orange-100 text-orange-600 mr-4">✓</span>
                   Mudah diskalakan (Scalable) seiring pertumbuhan bisnis
                 </li>
               </ul>
@@ -221,7 +221,7 @@ export default function Solutions() {
           </div>
           <div className="mt-8 flex lg:mt-0 lg:flex-shrink-0">
             <div className="inline-flex rounded-md shadow">
-              <a href="#" className="inline-flex items-center justify-center rounded-lg border border-transparent bg-cyan-600 px-8 py-4 text-base font-bold text-white hover:bg-cyan-500 transition-colors">
+              <a href="#" className="inline-flex items-center justify-center rounded-lg border border-transparent bg-orange-600 px-8 py-4 text-base font-bold text-white hover:bg-orange-500 transition-colors">
                 Minta Konsultasi
               </a>
             </div>

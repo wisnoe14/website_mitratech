@@ -66,12 +66,12 @@ export default function Insights() {
       {/* ========================================= */}
       <section className="relative overflow-hidden bg-slate-900 py-24 sm:py-32 border-b border-slate-800">
         <div className="absolute top-0 right-0 -translate-y-12 translate-x-1/3">
-          <div className="h-96 w-96 rounded-full bg-cyan-600/20 blur-[100px] pointer-events-none"></div>
+          <div className="h-96 w-96 rounded-full bg-orange-600/20 blur-[100px] pointer-events-none"></div>
         </div>
 
         <div className="relative mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
           <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
-            Tech <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">Insights</span> & Wawasan
+            Tech <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-blue-500">Insights</span> & Wawasan
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-base text-slate-300 sm:text-lg">
             Temukan berita terbaru, tren teknologi industri, panduan praktik terbaik (*best practices*), dan studi kasus dari para ahli infrastruktur kami.
@@ -83,7 +83,7 @@ export default function Insights() {
       {/* 2. FEATURED POST (Studi Kasus Utama)      */}
       {/* ========================================= */}
       <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 -mt-12 relative z-10">
-        <div className="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-xl ring-1 ring-slate-200 lg:flex-row transition-all hover:shadow-2xl hover:shadow-cyan-900/10 hover:ring-cyan-500">
+        <div className="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-xl ring-1 ring-slate-200 lg:flex-row transition-all hover:shadow-2xl hover:shadow-orange-900/10 hover:ring-orange-500">
           
           {/* Gambar Featured (Menggunakan Gradien & Pattern SVG) */}
           <div className="relative h-64 w-full shrink-0 bg-slate-800 lg:h-auto lg:w-1/2 overflow-hidden">
@@ -92,7 +92,7 @@ export default function Insights() {
             
             <div className="absolute inset-0 flex items-center justify-center z-10 transition-transform duration-500 group-hover:scale-105">
               {/* Ikon besar pengganti foto sementara */}
-              <svg className="h-24 w-24 text-cyan-500/50" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1}>
+              <svg className="h-24 w-24 text-orange-500/50" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1}>
                 <path strokeLinecap="round" strokeLinejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
               </svg>
             </div>
@@ -101,7 +101,7 @@ export default function Insights() {
           {/* Konten Featured */}
           <div className="flex flex-col justify-center p-8 sm:p-12 lg:w-1/2">
             <div className="flex items-center gap-4 text-xs font-semibold text-slate-500 mb-4">
-              <span className="inline-flex items-center rounded-full bg-cyan-100 px-3 py-1 text-cyan-700">
+              <span className="inline-flex items-center rounded-full bg-orange-100 px-3 py-1 text-orange-700">
                 {featuredPost.category}
               </span>
               <span>{featuredPost.date}</span>
@@ -113,7 +113,7 @@ export default function Insights() {
               </span>
             </div>
             
-            <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl leading-tight group-hover:text-cyan-600 transition-colors">
+            <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl leading-tight group-hover:text-orange-600 transition-colors">
               {featuredPost.title}
             </h2>
             <p className="mt-4 text-slate-600 leading-relaxed">
@@ -121,7 +121,7 @@ export default function Insights() {
             </p>
             
             <div className="mt-8">
-              <a href="#" className="inline-flex items-center font-bold text-cyan-600 hover:text-cyan-700">
+              <a href="#" className="inline-flex items-center font-bold text-orange-600 hover:text-orange-700">
                 Baca Studi Kasus
                 <svg className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
@@ -143,7 +143,7 @@ export default function Insights() {
             <h2 className="text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
               Artikel Terbaru
             </h2>
-            <a href="#" className="hidden sm:inline-flex items-center text-sm font-bold text-cyan-600 hover:text-cyan-700">
+            <a href="#" className="hidden sm:inline-flex items-center text-sm font-bold text-orange-600 hover:text-orange-700">
               Lihat Semua
               <svg className="ml-1 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                 <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
@@ -155,7 +155,7 @@ export default function Insights() {
             {articlesList.map((article, index) => (
               <article 
                 key={index}
-                className="group flex flex-col items-start justify-between rounded-2xl bg-white p-6 shadow-sm border border-slate-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:border-cyan-200"
+                className="group flex flex-col items-start justify-between rounded-2xl bg-white p-6 shadow-sm border border-slate-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:border-orange-200"
               >
                 <div className="flex items-center gap-x-4 text-xs">
                   <time dateTime={article.date} className="text-slate-500 font-medium">
@@ -167,7 +167,7 @@ export default function Insights() {
                 </div>
 
                 <div className="group relative mt-4 flex-1">
-                  <h3 className="mt-3 text-xl font-bold leading-snug text-slate-900 group-hover:text-cyan-600 transition-colors">
+                  <h3 className="mt-3 text-xl font-bold leading-snug text-slate-900 group-hover:text-orange-600 transition-colors">
                     <a href="#">
                       <span className="absolute inset-0"></span>
                       {article.title}
@@ -185,7 +185,7 @@ export default function Insights() {
                     </svg>
                     {article.readTime}
                   </span>
-                  <span className="text-sm font-bold text-cyan-600 group-hover:text-cyan-700 flex items-center">
+                  <span className="text-sm font-bold text-orange-600 group-hover:text-orange-700 flex items-center">
                     Baca
                     <svg className="ml-1 h-4 w-4 transition-transform group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                       <path strokeLinecap="round" strokeLinejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
@@ -197,7 +197,7 @@ export default function Insights() {
           </div>
 
           <div className="mt-10 sm:hidden text-center">
-            <a href="#" className="inline-flex items-center text-sm font-bold text-cyan-600 hover:text-cyan-700">
+            <a href="#" className="inline-flex items-center text-sm font-bold text-orange-600 hover:text-orange-700">
               Lihat Semua Artikel
               <svg className="ml-1 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                 <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
@@ -241,12 +241,12 @@ export default function Insights() {
                 type="email" 
                 autoComplete="email" 
                 required 
-                className="min-w-0 flex-auto rounded-lg border-0 bg-white/10 px-4 py-3.5 text-white shadow-sm ring-1 ring-inset ring-white/20 focus:ring-2 focus:ring-inset focus:ring-cyan-500 sm:text-sm sm:leading-6 placeholder:text-slate-400" 
+                className="min-w-0 flex-auto rounded-lg border-0 bg-white/10 px-4 py-3.5 text-white shadow-sm ring-1 ring-inset ring-white/20 focus:ring-2 focus:ring-inset focus:ring-orange-500 sm:text-sm sm:leading-6 placeholder:text-slate-400" 
                 placeholder="Masukkan email Anda" 
               />
               <button 
                 type="submit" 
-                className="flex-none rounded-lg bg-cyan-500 px-8 py-3.5 text-sm font-bold text-white shadow-sm hover:bg-cyan-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-500 transition-colors"
+                className="flex-none rounded-lg bg-orange-500 px-8 py-3.5 text-sm font-bold text-white shadow-sm hover:bg-orange-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 transition-colors"
               >
                 Berlangganan
               </button>

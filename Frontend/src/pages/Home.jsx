@@ -24,6 +24,37 @@ import Luminous from '../assets/Home/Luminous.svg';
 import Capsule from '../assets/Home/Capsule.svg';
 import Polymath from '../assets/Home/Polymath.svg';
 
+import Aruba from '../assets/Home/Partners/Aruba.png';
+import CISCO from '../assets/Home/Partners/CISCO.png';
+import EnGenius from '../assets/Home/Partners/EnGenius.png';
+import Extreme from '../assets/Home/Partners/Extreme.png';
+import Ruckus from '../assets/Home/Partners/Ruckus.png';
+import Ruijie from '../assets/Home/Partners/Ruijie.png';
+import Supermicro from '../assets/Home/Partners/Supermicro.png';
+import HPE from '../assets/Home/Partners/HPE.png';
+import HUAWEI from '../assets/Home/Partners/HUAWEI.png';
+import ZTE from '../assets/Home/Partners/ZTE.png';
+import TPLink from '../assets/Home/Partners/TP-Link.png';
+import Mikrotik from '../assets/Home/Partners/Mikrotik.png';
+import CommScope from '../assets/Home/Partners/CommScope.png';
+import Panduit from '../assets/Home/Partners/Panduit.png';
+import Nexans from '../assets/Home/Partners/Nexans.png';
+import Dahua from '../assets/Home/Partners/Dahua.png';
+import Honeywell from '../assets/Home/Partners/Honeywell.png';
+import Hikvision from '../assets/Home/Partners/Hikvision.png';
+import Hanwha from '../assets/Home/Partners/Hanwha.png';
+import Grandstream from '../assets/Home/Partners/Grandstream.png';
+import NEC from '../assets/Home/Partners/NEC.png';
+import Avaya from '../assets/Home/Partners/Avaya.png';
+import JBL from '../assets/Home/Partners/JBL.png';
+import BOSE from '../assets/Home/Partners/BOSE.png';
+import Poly from '../assets/Home/Partners/Poly.png';
+import Samsung from '../assets/Home/Partners/Samsung.png';
+import LG from '../assets/Home/Partners/LG.png';
+import Schneider from '../assets/Home/Partners/Schneider.png';
+import APC from '../assets/Home/Partners/APC.png';
+import Fortinet from '../assets/Home/Partners/Fortinet.png';
+
 import map from '../assets/Gambar_Map_Indonesia.jpg'; // Pastikan nama file map Anda sesuai
 import Footer from '../components/Footer';
 const backgroundImages = [bg1, bg2, bg3, bg4];
@@ -37,38 +68,38 @@ const row1Partners = [
   { name: 'Quotient', logo: Quotient },
   { name: 'FeatherDev', logo: FeatherDev },
   { name: 'Polymath', logo: Polymath },
-  { name: "Aruba", logo: "" },
-  { name: "CISCO", logo: "" },
-  { name: "EnGenius", logo: "" },
-  { name: "Extreme", logo: "" },
-  { name: "Ruckus", logo: "" },
-  { name: "Ruijie", logo: "" },
-  { name: "Supermicro", logo: "" },
-  { name: "HPE", logo: "" },
-  { name: "HUAWEI", logo: "" },
-  { name: "ZTE", logo: "" },
-  { name: "TP-Link", logo: "" },
-  { name: "Mikrotik", logo: "" },
-  { name: "CommScope", logo: "" },
-  { name: "Panduit", logo: "" },
-  { name: "Nexans", logo: "" }
+  { name: "Aruba", logo: Aruba },
+  { name: "CISCO", logo: CISCO },
+  { name: "EnGenius", logo: EnGenius },
+  { name: "Extreme", logo: Extreme },
+  { name: "Ruckus", logo: Ruckus },
+  { name: "Ruijie", logo: Ruijie },
+  { name: "Supermicro", logo: Supermicro },
+  { name: "HPE", logo: HPE },
+  { name: "HUAWEI", logo: HUAWEI },
+  { name: "ZTE", logo: ZTE },
+  { name: "TP-Link", logo: TPLink },
+  { name: "Mikrotik", logo: Mikrotik },
+  { name: "CommScope", logo: CommScope },
+  { name: "Panduit", logo: Panduit },
+  { name: "Nexans", logo: Nexans }
 ];
 const row2Partners = [
-  { name: "Dahua", logo: "" },
-  { name: "Honeywell", logo: "" },
-  { name: "Hikvision", logo: "" },
-  { name: "Hanwha", logo: "" },
-  { name: "Grandstream", logo: "" },
-  { name: "NEC", logo: "" },
-  { name: "Avaya", logo: "" },
-  { name: "JBL", logo: "" },
-  { name: "BOSE", logo: "" },
-  { name: "Poly", logo: "" },
-  { name: "Samsung", logo: "" },
-  { name: "LG", logo: "" },
-  { name: "Schneider", logo: "" },
-  { name: "APC", logo: "" },
-  { name: "Fortinet", logo: "" }
+  { name: "Dahua", logo: Dahua },
+  { name: "Honeywell", logo: Honeywell },
+  { name: "Hikvision", logo: Hikvision },
+  { name: "Hanwha", logo: Hanwha },
+  { name: "Grandstream", logo: Grandstream },
+  { name: "NEC", logo: NEC },
+  { name: "Avaya", logo: Avaya },
+  { name: "JBL", logo: JBL },
+  { name: "BOSE", logo: BOSE },
+  { name: "Poly", logo: Poly },
+  { name: "Samsung", logo: Samsung },
+  { name: "LG", logo: LG },
+  { name: "Schneider", logo: Schneider },
+  { name: "APC", logo: APC },
+  { name: "Fortinet", logo: Fortinet }
 ];
 
 export default function Home() {
@@ -316,8 +347,8 @@ export default function Home() {
           {/* --- KODE POINTING BALI --- */}
           <div className="absolute top-[65%] left-[44%] md:top-[85%] md:left-[48%] lg:top-[85%] lg:left-[44%] flex flex-col items-center -translate-x-1/2 -translate-y-1/2">
             <span className="relative flex h-5 w-5">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-cyan-400 opacity-75"></span>
-              <span className="relative inline-flex h-5 w-5 rounded-full bg-cyan-500 shadow-[0_0_10px_rgba(6,182,212,0.8)]"></span>
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-orange-400 opacity-75"></span>
+              <span className="relative inline-flex h-5 w-5 rounded-full bg-orange-500 shadow-[0_0_10px_rgba(6,182,212,0.8)]"></span>
             </span>
           </div>
           
@@ -333,7 +364,7 @@ export default function Home() {
     
     {/* Header Section */}
     <div className="mb-12 text-center sm:mb-16">
-      <span className="text-xs sm:text-sm font-bold uppercase tracking-widest text-cyan-600">
+      <span className="text-xs sm:text-sm font-bold uppercase tracking-widest text-orange-600">
         What We Do
       </span>
       <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
@@ -348,8 +379,8 @@ export default function Home() {
     <div className="grid grid-cols-1 gap-6 sm:gap-8 md:grid-cols-2 lg:grid-cols-3">
       
       {/* 1. Consultancy Services */}
-      <article className="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-cyan-200 hover:shadow-xl">
-        <div className="mb-5 sm:mb-6 inline-flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-xl bg-slate-100 text-cyan-600 transition-colors duration-300 group-hover:bg-cyan-500 group-hover:text-white" aria-hidden="true">
+      <article className="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-orange-200 hover:shadow-xl">
+        <div className="mb-5 sm:mb-6 inline-flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-xl bg-slate-100 text-orange-600 transition-colors duration-300 group-hover:bg-orange-500 group-hover:text-white" aria-hidden="true">
           <svg className="h-6 w-6 sm:h-7 sm:w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
             <path strokeLinecap="round" strokeLinejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
           </svg>
@@ -357,19 +388,19 @@ export default function Home() {
         <h3 className="mb-4 text-lg sm:text-xl font-bold text-slate-900">Consultancy Services</h3>
         <ul className="space-y-3">
           <li className="flex items-start text-sm text-slate-600">
-            <svg className="mr-2.5 h-5 w-5 shrink-0 text-cyan-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+            <svg className="mr-2.5 h-5 w-5 shrink-0 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
               <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
             </svg>
             <span className="leading-tight">Design and Build</span>
           </li>
           <li className="flex items-start text-sm text-slate-600">
-            <svg className="mr-2.5 h-5 w-5 shrink-0 text-cyan-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+            <svg className="mr-2.5 h-5 w-5 shrink-0 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
               <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
             </svg>
             <span className="leading-tight">Business Digitalization</span>
           </li>
           <li className="flex items-start text-sm text-slate-600">
-            <svg className="mr-2.5 h-5 w-5 shrink-0 text-cyan-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+            <svg className="mr-2.5 h-5 w-5 shrink-0 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
               <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
             </svg>
             <span className="leading-tight">Intelligent Automation</span>
@@ -378,8 +409,8 @@ export default function Home() {
       </article>
 
       {/* 2. Managed Services */}
-      <article className="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-cyan-200 hover:shadow-xl">
-        <div className="mb-5 sm:mb-6 inline-flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-xl bg-slate-100 text-cyan-600 transition-colors duration-300 group-hover:bg-cyan-500 group-hover:text-white" aria-hidden="true">
+      <article className="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-orange-200 hover:shadow-xl">
+        <div className="mb-5 sm:mb-6 inline-flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-xl bg-slate-100 text-orange-600 transition-colors duration-300 group-hover:bg-orange-500 group-hover:text-white" aria-hidden="true">
           <svg className="h-6 w-6 sm:h-7 sm:w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
             <path strokeLinecap="round" strokeLinejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
             <path strokeLinecap="round" strokeLinejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
@@ -388,19 +419,19 @@ export default function Home() {
         <h3 className="mb-4 text-lg sm:text-xl font-bold text-slate-900">Managed Services</h3>
         <ul className="space-y-3">
           <li className="flex items-start text-sm text-slate-600">
-            <svg className="mr-2.5 h-5 w-5 shrink-0 text-cyan-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+            <svg className="mr-2.5 h-5 w-5 shrink-0 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
               <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
             </svg>
             <span className="leading-tight">Network Operation Center (NOC)</span>
           </li>
           <li className="flex items-start text-sm text-slate-600">
-            <svg className="mr-2.5 h-5 w-5 shrink-0 text-cyan-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+            <svg className="mr-2.5 h-5 w-5 shrink-0 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
               <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
             </svg>
             <span className="leading-tight">Helpdesk and Operation Support</span>
           </li>
           <li className="flex items-start text-sm text-slate-600">
-            <svg className="mr-2.5 h-5 w-5 shrink-0 text-cyan-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+            <svg className="mr-2.5 h-5 w-5 shrink-0 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
               <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
             </svg>
             <span className="leading-tight">IT Infrastructure Management</span>
@@ -409,8 +440,8 @@ export default function Home() {
       </article>
 
       {/* 3. Hospitality */}
-      <article className="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-cyan-200 hover:shadow-xl">
-        <div className="mb-5 sm:mb-6 inline-flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-xl bg-slate-100 text-cyan-600 transition-colors duration-300 group-hover:bg-cyan-500 group-hover:text-white" aria-hidden="true">
+      <article className="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-orange-200 hover:shadow-xl">
+        <div className="mb-5 sm:mb-6 inline-flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-xl bg-slate-100 text-orange-600 transition-colors duration-300 group-hover:bg-orange-500 group-hover:text-white" aria-hidden="true">
           <svg className="h-6 w-6 sm:h-7 sm:w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
             <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21" />
           </svg>
@@ -418,31 +449,31 @@ export default function Home() {
         <h3 className="mb-4 text-lg sm:text-xl font-bold text-slate-900">Hospitality</h3>
         <ul className="space-y-3">
           <li className="flex items-start text-sm text-slate-600">
-            <svg className="mr-2.5 h-5 w-5 shrink-0 text-cyan-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+            <svg className="mr-2.5 h-5 w-5 shrink-0 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
               <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
             </svg>
             <span className="leading-tight">PMS Integration</span>
           </li>
           <li className="flex items-start text-sm text-slate-600">
-            <svg className="mr-2.5 h-5 w-5 shrink-0 text-cyan-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+            <svg className="mr-2.5 h-5 w-5 shrink-0 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
               <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
             </svg>
             <span className="leading-tight">Network Infrastructure & Wi-Fi</span>
           </li>
           <li className="flex items-start text-sm text-slate-600">
-            <svg className="mr-2.5 h-5 w-5 shrink-0 text-cyan-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+            <svg className="mr-2.5 h-5 w-5 shrink-0 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
               <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
             </svg>
             <span className="leading-tight">Guest-Facing Technology</span>
           </li>
           <li className="flex items-start text-sm text-slate-600">
-            <svg className="mr-2.5 h-5 w-5 shrink-0 text-cyan-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+            <svg className="mr-2.5 h-5 w-5 shrink-0 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
               <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
             </svg>
             <span className="leading-tight">Smart Connectivity</span>
           </li>
           <li className="flex items-start text-sm text-slate-600">
-            <svg className="mr-2.5 h-5 w-5 shrink-0 text-cyan-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+            <svg className="mr-2.5 h-5 w-5 shrink-0 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
               <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
             </svg>
             <span className="leading-tight">IT Security & 24/7 Support</span>
@@ -451,8 +482,8 @@ export default function Home() {
       </article>
 
       {/* 4. Professional Services */}
-      <article className="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-cyan-200 hover:shadow-xl">
-        <div className="mb-5 sm:mb-6 inline-flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-xl bg-slate-100 text-cyan-600 transition-colors duration-300 group-hover:bg-cyan-500 group-hover:text-white" aria-hidden="true">
+      <article className="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-orange-200 hover:shadow-xl">
+        <div className="mb-5 sm:mb-6 inline-flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-xl bg-slate-100 text-orange-600 transition-colors duration-300 group-hover:bg-orange-500 group-hover:text-white" aria-hidden="true">
           <svg className="h-6 w-6 sm:h-7 sm:w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
             <path strokeLinecap="round" strokeLinejoin="round" d="M11.42 15.17L17.25 21A2.652 2.652 0 0021 17.25l-5.83-5.83M15.17 11.42L21 5.58A2.652 2.652 0 0017.25 1.83l-5.83 5.83m-3.84 3.84L1.83 17.25A2.652 2.652 0 005.58 21l5.83-5.83m3.84-3.84l-5.83-5.83A2.652 2.652 0 001.83 5.58l5.83 5.83" />
           </svg>
@@ -460,25 +491,25 @@ export default function Home() {
         <h3 className="mb-4 text-lg sm:text-xl font-bold text-slate-900">Professional Services</h3>
         <ul className="space-y-3">
           <li className="flex items-start text-sm text-slate-600">
-            <svg className="mr-2.5 h-5 w-5 shrink-0 text-cyan-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+            <svg className="mr-2.5 h-5 w-5 shrink-0 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
               <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
             </svg>
             <span className="leading-tight">Program and Project Management</span>
           </li>
           <li className="flex items-start text-sm text-slate-600">
-            <svg className="mr-2.5 h-5 w-5 shrink-0 text-cyan-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+            <svg className="mr-2.5 h-5 w-5 shrink-0 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
               <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
             </svg>
             <span className="leading-tight">Hardware and System Maintenance</span>
           </li>
           <li className="flex items-start text-sm text-slate-600">
-            <svg className="mr-2.5 h-5 w-5 shrink-0 text-cyan-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+            <svg className="mr-2.5 h-5 w-5 shrink-0 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
               <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
             </svg>
             <span className="leading-tight">Infrastructure and Software</span>
           </li>
           <li className="flex items-start text-sm text-slate-600">
-            <svg className="mr-2.5 h-5 w-5 shrink-0 text-cyan-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+            <svg className="mr-2.5 h-5 w-5 shrink-0 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
               <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
             </svg>
             <span className="leading-tight">Network and Cybersecurity</span>
@@ -487,8 +518,8 @@ export default function Home() {
       </article>
 
       {/* 5. AI Integration */}
-      <article className="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-cyan-200 hover:shadow-xl">
-        <div className="mb-5 sm:mb-6 inline-flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-xl bg-slate-100 text-cyan-600 transition-colors duration-300 group-hover:bg-cyan-500 group-hover:text-white" aria-hidden="true">
+      <article className="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-orange-200 hover:shadow-xl">
+        <div className="mb-5 sm:mb-6 inline-flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-xl bg-slate-100 text-orange-600 transition-colors duration-300 group-hover:bg-orange-500 group-hover:text-white" aria-hidden="true">
           <svg className="h-6 w-6 sm:h-7 sm:w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
             <path strokeLinecap="round" strokeLinejoin="round" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z" />
           </svg>
@@ -496,19 +527,19 @@ export default function Home() {
         <h3 className="mb-4 text-lg sm:text-xl font-bold text-slate-900">AI Integration</h3>
         <ul className="space-y-3">
           <li className="flex items-start text-sm text-slate-600">
-            <svg className="mr-2.5 h-5 w-5 shrink-0 text-cyan-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+            <svg className="mr-2.5 h-5 w-5 shrink-0 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
               <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
             </svg>
             <span className="leading-tight">AI Infrastructure</span>
           </li>
           <li className="flex items-start text-sm text-slate-600">
-            <svg className="mr-2.5 h-5 w-5 shrink-0 text-cyan-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+            <svg className="mr-2.5 h-5 w-5 shrink-0 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
               <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
             </svg>
             <span className="leading-tight">AI Powered CRM</span>
           </li>
           <li className="flex items-start text-sm text-slate-600">
-            <svg className="mr-2.5 h-5 w-5 shrink-0 text-cyan-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+            <svg className="mr-2.5 h-5 w-5 shrink-0 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
               <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
             </svg>
             <span className="leading-tight">CCTV Camera Analytic</span>
@@ -517,8 +548,8 @@ export default function Home() {
       </article>
 
       {/* 6. Maintenance */}
-      <article className="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-cyan-200 hover:shadow-xl">
-        <div className="mb-5 sm:mb-6 inline-flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-xl bg-slate-100 text-cyan-600 transition-colors duration-300 group-hover:bg-cyan-500 group-hover:text-white" aria-hidden="true">
+      <article className="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-orange-200 hover:shadow-xl">
+        <div className="mb-5 sm:mb-6 inline-flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-xl bg-slate-100 text-orange-600 transition-colors duration-300 group-hover:bg-orange-500 group-hover:text-white" aria-hidden="true">
           <svg className="h-6 w-6 sm:h-7 sm:w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
             <path strokeLinecap="round" strokeLinejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.42-3.113 1.157-4.418" />
           </svg>
@@ -526,13 +557,13 @@ export default function Home() {
         <h3 className="mb-4 text-lg sm:text-xl font-bold text-slate-900">Maintenance</h3>
         <ul className="space-y-3">
           <li className="flex items-start text-sm text-slate-600">
-            <svg className="mr-2.5 h-5 w-5 shrink-0 text-cyan-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+            <svg className="mr-2.5 h-5 w-5 shrink-0 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
               <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
             </svg>
             <span className="leading-tight">Preventive Maintenance</span>
           </li>
           <li className="flex items-start text-sm text-slate-600">
-            <svg className="mr-2.5 h-5 w-5 shrink-0 text-cyan-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+            <svg className="mr-2.5 h-5 w-5 shrink-0 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
               <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
             </svg>
             <span className="leading-tight">Corrective Maintenance</span>
@@ -633,7 +664,7 @@ export default function Home() {
       <section className="relative w-full bg-slate-900 py-16 text-white overflow-hidden border-t border-slate-800">
         <div className="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
           
-          <h2 className="text-sm font-bold tracking-widest uppercase text-cyan-400 mb-8">
+          <h2 className="text-sm font-bold tracking-widest uppercase text-orange-400 mb-8">
             Trusted by Industry Leaders
           </h2>
           
@@ -692,7 +723,7 @@ export default function Home() {
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
         <div className="mb-14">
-          <span className="text-cyan-400 text-sm font-semibold tracking-widest uppercase">
+          <span className="text-orange-400 text-sm font-semibold tracking-widest uppercase">
             Collaborative Network
           </span>
           <h2 className="text-3xl font-extrabold tracking-tight text-white sm:text-4xl mt-2">

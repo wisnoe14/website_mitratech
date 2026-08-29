@@ -10,15 +10,15 @@ export default function Contact() {
       <section className="relative overflow-hidden bg-slate-900 py-24 sm:py-32">
         {/* Dekorasi Glow */}
         <div className="absolute top-0 left-0 -translate-x-1/4 -translate-y-1/4">
-          <div className="h-96 w-96 rounded-full bg-cyan-600/20 blur-[100px] pointer-events-none"></div>
+          <div className="h-96 w-96 rounded-full bg-orange-600/20 blur-[100px] pointer-events-none"></div>
         </div>
 
         <div className="relative mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
-          <span className="text-sm font-bold uppercase tracking-widest text-cyan-500">
+          <span className="text-sm font-bold uppercase tracking-widest text-orange-500">
             Get in Touch
           </span>
           <h1 className="mt-4 text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
-            Hubungi <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">Tim Ahli Kami</span>
+            Hubungi <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-blue-500">Tim Ahli Kami</span>
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-base text-slate-300 sm:text-lg">
             Apakah Anda membutuhkan konsultasi infrastruktur jaringan, pengadaan perangkat, atau dukungan teknis? Kami siap membantu mewujudkan solusi terbaik untuk bisnis Anda.
@@ -56,7 +56,7 @@ export default function Contact() {
                       autoComplete="name"
                       required
                       placeholder="John Doe"
-                      className="block w-full rounded-lg border-0 px-4 py-3 text-slate-900 shadow-sm ring-1 ring-inset ring-slate-300 placeholder:text-slate-400 focus:ring-2 focus:ring-inset focus:ring-cyan-600 sm:text-sm sm:leading-6 transition-shadow"
+                      className="block w-full rounded-lg border-0 px-4 py-3 text-slate-900 shadow-sm ring-1 ring-inset ring-slate-300 placeholder:text-slate-400 focus:ring-2 focus:ring-inset focus:ring-orange-600 sm:text-sm sm:leading-6 transition-shadow"
                     />
                   </div>
                 </div>
@@ -74,7 +74,7 @@ export default function Contact() {
                       autoComplete="email"
                       required
                       placeholder="john@company.com"
-                      className="block w-full rounded-lg border-0 px-4 py-3 text-slate-900 shadow-sm ring-1 ring-inset ring-slate-300 placeholder:text-slate-400 focus:ring-2 focus:ring-inset focus:ring-cyan-600 sm:text-sm sm:leading-6 transition-shadow"
+                      className="block w-full rounded-lg border-0 px-4 py-3 text-slate-900 shadow-sm ring-1 ring-inset ring-slate-300 placeholder:text-slate-400 focus:ring-2 focus:ring-inset focus:ring-orange-600 sm:text-sm sm:leading-6 transition-shadow"
                     />
                   </div>
                 </div>
@@ -91,7 +91,7 @@ export default function Contact() {
                       id="company"
                       autoComplete="organization"
                       placeholder="PT Maju Bersama"
-                      className="block w-full rounded-lg border-0 px-4 py-3 text-slate-900 shadow-sm ring-1 ring-inset ring-slate-300 placeholder:text-slate-400 focus:ring-2 focus:ring-inset focus:ring-cyan-600 sm:text-sm sm:leading-6 transition-shadow"
+                      className="block w-full rounded-lg border-0 px-4 py-3 text-slate-900 shadow-sm ring-1 ring-inset ring-slate-300 placeholder:text-slate-400 focus:ring-2 focus:ring-inset focus:ring-orange-600 sm:text-sm sm:leading-6 transition-shadow"
                     />
                   </div>
                 </div>
@@ -108,7 +108,7 @@ export default function Contact() {
                       id="phone"
                       autoComplete="tel"
                       placeholder="+62 812 3456 7890"
-                      className="block w-full rounded-lg border-0 px-4 py-3 text-slate-900 shadow-sm ring-1 ring-inset ring-slate-300 placeholder:text-slate-400 focus:ring-2 focus:ring-inset focus:ring-cyan-600 sm:text-sm sm:leading-6 transition-shadow"
+                      className="block w-full rounded-lg border-0 px-4 py-3 text-slate-900 shadow-sm ring-1 ring-inset ring-slate-300 placeholder:text-slate-400 focus:ring-2 focus:ring-inset focus:ring-orange-600 sm:text-sm sm:leading-6 transition-shadow"
                     />
                   </div>
                 </div>
@@ -124,7 +124,7 @@ export default function Contact() {
                     id="service"
                     name="service"
                     required
-                    className="block w-full rounded-lg border-0 px-4 py-3 text-slate-900 shadow-sm ring-1 ring-inset ring-slate-300 focus:ring-2 focus:ring-inset focus:ring-cyan-600 sm:text-sm sm:leading-6"
+                    className="block w-full rounded-lg border-0 px-4 py-3 text-slate-900 shadow-sm ring-1 ring-inset ring-slate-300 focus:ring-2 focus:ring-inset focus:ring-orange-600 sm:text-sm sm:leading-6"
                   >
                     <option value="">-- Pilih Topik --</option>
                     <option value="networking">Networking & Cabling</option>
@@ -148,7 +148,7 @@ export default function Contact() {
                     rows={5}
                     required
                     placeholder="Ceritakan secara singkat masalah atau kebutuhan infrastruktur yang ingin Anda diskusikan..."
-                    className="block w-full rounded-lg border-0 px-4 py-3 text-slate-900 shadow-sm ring-1 ring-inset ring-slate-300 placeholder:text-slate-400 focus:ring-2 focus:ring-inset focus:ring-cyan-600 sm:text-sm sm:leading-6 transition-shadow resize-none"
+                    className="block w-full rounded-lg border-0 px-4 py-3 text-slate-900 shadow-sm ring-1 ring-inset ring-slate-300 placeholder:text-slate-400 focus:ring-2 focus:ring-inset focus:ring-orange-600 sm:text-sm sm:leading-6 transition-shadow resize-none"
                   />
                 </div>
               </div>
@@ -157,7 +157,7 @@ export default function Contact() {
               <div className="pt-2">
                 <button
                   type="submit"
-                  className="w-full rounded-lg bg-cyan-600 px-8 py-4 text-center text-sm font-bold text-white shadow-md hover:bg-cyan-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-600 transition-all duration-300"
+                  className="w-full rounded-lg bg-orange-600 px-8 py-4 text-center text-sm font-bold text-white shadow-md hover:bg-orange-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 transition-all duration-300"
                 >
                   Kirim Pesan Sekarang
                 </button>
@@ -179,7 +179,7 @@ export default function Contact() {
               <div className="space-y-6">
                 {/* Alamat */}
                 <div className="flex gap-x-4">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-slate-800 text-cyan-400">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-slate-800 text-orange-400">
                     <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                       <path strokeLinecap="round" strokeLinejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
                       <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
@@ -197,14 +197,14 @@ export default function Contact() {
 
                 {/* Email */}
                 <div className="flex gap-x-4">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-slate-800 text-cyan-400">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-slate-800 text-orange-400">
                     <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                       <path strokeLinecap="round" strokeLinejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
                     </svg>
                   </div>
                   <div>
                     <h4 className="text-sm font-semibold">Alamat Email</h4>
-                    <a href="mailto:hello@company.com" className="mt-1 text-sm text-slate-400 hover:text-cyan-400 transition-colors">
+                    <a href="mailto:hello@company.com" className="mt-1 text-sm text-slate-400 hover:text-orange-400 transition-colors">
                       hello@company.com
                     </a>
                   </div>
@@ -212,7 +212,7 @@ export default function Contact() {
 
                 {/* Telepon */}
                 <div className="flex gap-x-4">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-slate-800 text-cyan-400">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-slate-800 text-orange-400">
                     <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                       <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-2.896-1.596-5.48-4.08-7.074-6.97l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
                     </svg>
@@ -229,12 +229,12 @@ export default function Contact() {
             </div>
 
             {/* Kotak Bantuan Darurat / NOC */}
-            <div className="rounded-2xl border border-cyan-200 bg-cyan-50 p-6 shadow-sm">
-              <h3 className="text-base font-bold text-cyan-900 mb-2">Bantuan Darurat IT (24/7)</h3>
-              <p className="text-sm text-cyan-700 leading-relaxed mb-4">
+            <div className="rounded-2xl border border-orange-200 bg-orange-50 p-6 shadow-sm">
+              <h3 className="text-base font-bold text-orange-900 mb-2">Bantuan Darurat IT (24/7)</h3>
+              <p className="text-sm text-orange-700 leading-relaxed mb-4">
                 Klien dengan kontrak *Managed Services* aktif yang mengalami insiden jaringan dapat langsung menghubungi tim NOC kami.
               </p>
-              <a href="tel:+628001234567" className="inline-flex w-full items-center justify-center rounded-lg bg-cyan-100 px-4 py-2.5 text-sm font-bold text-cyan-800 hover:bg-cyan-200 transition-colors">
+              <a href="tel:+628001234567" className="inline-flex w-full items-center justify-center rounded-lg bg-orange-100 px-4 py-2.5 text-sm font-bold text-orange-800 hover:bg-orange-200 transition-colors">
                 ☎ Hubungi NOC
               </a>
             </div>
