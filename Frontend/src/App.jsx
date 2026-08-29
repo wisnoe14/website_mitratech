@@ -1,90 +1,53 @@
-import { useEffect, useState } from 'react'; // Tambahkan useState di sini
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
-import Lenis from 'lenis';
-
-// Import Komponen & Halaman
+import { lazy, Suspense, useEffect } from 'react';
+import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
 import Navbar from './components/Navbar';
-import Home from './pages/Home';
-import About from './pages/About';
-import Services from './pages/Services';
-import Solutions from './pages/Solutions';
-import Insights from './pages/Insights';
-import Contact from './pages/Contact';
+import Footer from './components/Footer';
 
-import Loader from './components/loader';
+const Home = lazy(() => import('./pages/Home'));
+const About = lazy(() => import('./pages/About'));
+const Services = lazy(() => import('./pages/Services'));
+const Solutions = lazy(() => import('./pages/Solutions'));
+const Projects = lazy(() => import('./pages/Projects'));
+const ProjectDetail = lazy(() => import('./pages/ProjectDetail'));
+const Contact = lazy(() => import('./pages/Contact'));
+const Legal = lazy(() => import('./pages/Legal'));
+const NotFound = lazy(() => import('./pages/NotFound'));
 
-// Komponen pembantu untuk mendeteksi perpindahan halaman
-function ScrollToTopAndLoad({ setIsLoading }) {
-  const location = useLocation();
-
+function RouteEffects() {
+  const { pathname } = useLocation();
   useEffect(() => {
-    // 1. Setiap kali URL berubah (pindah halaman), aktifkan loading
-    setIsLoading(true);
-    
-    // Opsional: Gulir layar kembali ke atas
-    window.scrollTo(0, 0); 
-
-    // 2. Matikan loading setelah 1 detik (simulasi waktu memuat data)
-    const timer = setTimeout(() => {
-      setIsLoading(false);
-    }, 500); // Angka 1000 = 1 detik. Bisa Anda sesuaikan.
-
-    return () => clearTimeout(timer);
-  }, [location.pathname]); // Dipicu saat path berubah
-
+    window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
+  }, [pathname]);
   return null;
 }
 
-function App() {
-  // Tambahkan state loading di sini
-  const [isLoading, setIsLoading] = useState(true);
+function PageLoader() {
+  return <div className="flex min-h-[45vh] items-center justify-center" role="status" aria-live="polite"><div className="h-10 w-10 animate-spin rounded-full border-4 border-slate-200 border-t-orange-500 motion-reduce:animate-none" /><span className="sr-only">Memuat halaman</span></div>;
+}
 
-  useEffect(() => {
-    // Inisialisasi Lenis untuk efek scroll yang halus dan elegan
-    const lenis = new Lenis({
-      duration: 1.2, // Atur durasi (semakin besar angkanya, semakin lambat & halus gulirannya)
-      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-      direction: 'vertical',
-      smooth: true,
-    });
-
-    function raf(time) {
-      lenis.raf(time);
-      requestAnimationFrame(raf);
-    }
-
-    requestAnimationFrame(raf);
-
-    // Membersihkan event listener saat komponen ditutup
-    return () => {
-      lenis.destroy();
-    };
-  }, []);
-
+export default function App() {
   return (
     <BrowserRouter>
-      {/* 1. Pasang deteksi URL untuk memicu loading */}
-      <ScrollToTopAndLoad setIsLoading={setIsLoading} />
-
-      {/* 2. Tampilkan Loader jika isLoading bernilai true */}
-      {isLoading && <Loader />}
-
-      {/* Navbar diletakkan di luar Routes agar selalu tampil di atas */}
+      <RouteEffects />
+      <a href="#main-content" className="sr-only z-[100] rounded bg-white px-4 py-3 font-bold text-slate-950 focus:not-sr-only focus:fixed focus:left-4 focus:top-4">Lewati ke konten utama</a>
       <Navbar />
-
-      {/* Area konten yang akan berganti-ganti sesuai URL */}
-      <main>
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/about" element={<About />} />
-          <Route path="/services" element={<Services />} />
-          <Route path="/solutions" element={<Solutions />} />
-          <Route path="/insights" element={<Insights />} />
-          <Route path="/contact" element={<Contact />} />
-        </Routes>
+      <main id="main-content">
+        <Suspense fallback={<PageLoader />}>
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/services" element={<Services />} />
+            <Route path="/solutions" element={<Solutions />} />
+            <Route path="/projects" element={<Projects />} />
+            <Route path="/projects/:slug" element={<ProjectDetail />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="/privacy" element={<Legal type="privacy" />} />
+            <Route path="/terms" element={<Legal type="terms" />} />
+            <Route path="*" element={<NotFound />} />
+          </Routes>
+        </Suspense>
       </main>
+      <Footer />
     </BrowserRouter>
   );
 }
-
-export default App;
