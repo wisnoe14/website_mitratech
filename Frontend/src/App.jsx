@@ -11,7 +11,7 @@ import Solutions from './pages/Solutions';
 import Insights from './pages/Insights';
 import Contact from './pages/Contact';
 
-import Loader from './components/loader';
+import Loader from './components/Loader';
 
 // Komponen pembantu untuk mendeteksi perpindahan halaman
 function ScrollToTopAndLoad({ setIsLoading }) {
