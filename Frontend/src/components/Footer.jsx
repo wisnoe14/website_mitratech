@@ -1,103 +1,44 @@
 import { Link } from 'react-router-dom';
+import logoImage from '../assets/logo_mitratech.png';
+import { company } from '../data/company';
+
+const footerLinks = [
+  { label: 'Tentang Kami', to: '/about' },
+  { label: 'Layanan', to: '/services' },
+  { label: 'Solusi', to: '/solutions' },
+  { label: 'Proyek', to: '/projects' },
+  { label: 'Kontak', to: '/contact' },
+];
 
 export default function Footer() {
   return (
-    <footer className="w-full bg-[#1a1a1a] text-slate-300 pt-16 pb-12 border-t border-slate-800">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        
-        {/* Grid Utama Footer (4 Kolom) */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-800">
-          
-          {/* Kolom 1: Informasi Perusahaan & Logo */}
-          <div className="space-y-4">
-            <div className="flex items-center space-x-3">
-              <span className="text-xl font-extrabold tracking-tight text-white">
-                IT Infrastructure
-              </span>
-            </div>
-            <p className="text-sm text-slate-400 leading-relaxed">
-              Menghadirkan solusi infrastruktur dan teknologi informasi terdepan untuk mendukung transformasi digital dan efisiensi operasional bisnis Anda.
-            </p>
-            <div className="pt-2">
-              <span className="text-xs uppercase tracking-widest text-orange-400 font-semibold">Headquarters</span>
-              <p className="text-sm text-slate-300 mt-1">Bali, Indonesia</p>
-            </div>
-          </div>
-
-          {/* Kolom 2: Tautan Cepat (Quick Links) */}
+    <footer className="border-t border-slate-800 bg-slate-950 text-slate-300">
+      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+        <div className="grid gap-10 border-b border-slate-800 pb-12 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr]">
           <div>
-            <h3 className="text-sm font-semibold tracking-wider text-white uppercase mb-4">
-              Quick Links
-            </h3>
-            <ul className="space-y-3 text-sm">
-              <li>
-                <Link to="/" className="hover:text-orange-400 transition-colors">Home</Link>
-              </li>
-              <li>
-                <Link to="/about" className="hover:text-orange-400 transition-colors">About Us</Link>
-              </li>
-              <li>
-                <Link to="/services" className="hover:text-orange-400 transition-colors">Services & Sectors</Link>
-              </li>
-              <li>
-                <Link to="/projects" className="hover:text-orange-400 transition-colors">Our Projects</Link>
-              </li>
-              <li>
-                <Link to="/contact" className="hover:text-orange-400 transition-colors">Contact Us</Link>
-              </li>
+            <img src={logoImage} alt="" className="h-14 w-auto rounded bg-white p-2" />
+            <p className="mt-5 max-w-md text-sm leading-7 text-slate-400">Partner integrasi sistem, cloud architecture, keamanan siber, dan managed infrastructure untuk operasional yang andal dan siap berkembang.</p>
+            <p className="mt-4 text-sm font-semibold text-white">{company.location}</p>
+          </div>
+          <div>
+            <h2 className="text-sm font-bold uppercase tracking-[0.2em] text-white">Jelajahi</h2>
+            <ul className="mt-5 grid grid-cols-2 gap-3 text-sm">
+              {footerLinks.map((link) => <li key={link.to}><Link to={link.to} className="transition hover:text-orange-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">{link.label}</Link></li>)}
             </ul>
           </div>
-
-          {/* Kolom 3: Layanan Utama (Services) */}
           <div>
-            <h3 className="text-sm font-semibold tracking-wider text-white uppercase mb-4">
-              Core Services
-            </h3>
-            <ul className="space-y-3 text-sm text-slate-400">
-              <li className="hover:text-white transition-colors cursor-pointer">Network Infrastructure</li>
-              <li className="hover:text-white transition-colors cursor-pointer">Cybersecurity Solutions</li>
-              <li className="hover:text-white transition-colors cursor-pointer">Building Automation</li>
-              <li className="hover:text-white transition-colors cursor-pointer">Hospitality Tech Integration</li>
-              <li className="hover:text-white transition-colors cursor-pointer">AI & Digital Systems</li>
-            </ul>
-          </div>
-
-          {/* Kolom 4: Hubungi Kami & Newsletter */}
-          <div>
-            <h3 className="text-sm font-semibold tracking-wider text-white uppercase mb-4">
-              Stay Connected
-            </h3>
-            <p className="text-sm text-slate-400 mb-4">
-              Dapatkan pembaruan terbaru seputar teknologi dan portofolio proyek kami.
-            </p>
-            
-            <form onSubmit={(e) => e.preventDefault()} className="flex flex-col space-y-2">
-              <input 
-                type="email" 
-                placeholder="Masukkan email anda" 
-                className="bg-slate-800 border border-slate-700 rounded-lg px-4 py-2.5 text-sm text-white focus:outline-none focus:border-orange-400 transition-colors"
-              />
-              <button 
-                type="submit"
-                className="bg-orange-500 hover:bg-orange-600 text-slate-950 font-semibold py-2.5 px-4 rounded-lg text-sm transition-colors cursor-pointer"
-              >
-                Subscribe
-              </button>
-            </form>
-          </div>
-
-        </div>
-
-        {/* Bagian Bawah: Hak Cipta & Sosmed */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500">
-          <p>© {new Date().getFullYear()} IT Infrastructure Company. All rights reserved.</p>
-          <div className="flex space-x-6 mt-4 sm:mt-0">
-            <a href="#privacy" className="hover:text-slate-400 transition-colors">Privacy Policy</a>
-            <a href="#terms" className="hover:text-slate-400 transition-colors">Terms of Service</a>
-            <a href="#security" className="hover:text-slate-400 transition-colors">Security</a>
+            <h2 className="text-sm font-bold uppercase tracking-[0.2em] text-white">Hubungi Kami</h2>
+            <div className="mt-5 space-y-3 text-sm text-slate-400">
+              <a className="block transition hover:text-orange-400" href={`mailto:${company.email}`}>{company.email}</a>
+              <a className="block transition hover:text-orange-400" href={`tel:${company.phoneHref}`}>{company.phone}</a>
+              <p>Senin - Jumat, 09.00 - 17.00 WITA</p>
+            </div>
           </div>
         </div>
-
+        <div className="flex flex-col gap-4 pt-8 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+          <p>© {new Date().getFullYear()} {company.name}. All rights reserved.</p>
+          <div className="flex gap-5"><Link to="/privacy" className="hover:text-slate-300">Privacy Policy</Link><Link to="/terms" className="hover:text-slate-300">Terms of Service</Link></div>
+        </div>
       </div>
     </footer>
   );
